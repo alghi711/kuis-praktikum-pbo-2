@@ -1,0 +1,33 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Main",
+            "request": "launch",
+            "mainClass": "Main",
+            "projectName": "quiz_35fb3750"
+        },
+        {
+            "type": "java",
+            "name": "Soal 1 - Suara hewan",
+            "request": "launch",
+            "mainClass": "soal1",
+            "console": "integratedTerminal"
+        },
+        {
+            "type": "java",
+            "name": "Soal 2 - Biaya parkir",
+            "request": "launch",
+            "mainClass": "soal2",
+            "console": "integratedTerminal"
+        },
+        {
+            "type": "java",
+            "name": "Soal 3 - Pengiriman barang",
+            "request": "launch",
+            "mainClass": "soal3",
+            "console": "integratedTerminal"
+        }
+    ]
+}

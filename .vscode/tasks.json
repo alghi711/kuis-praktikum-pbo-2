@@ -1,0 +1,56 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Jalankan Soal 1 - Suara hewan",
+            "type": "process",
+            "command": "java",
+            "args": [
+                "soal1/soal1.java"
+            ],
+            "options": {
+                "cwd": "${workspaceFolder}"
+            },
+            "presentation": {
+                "reveal": "always",
+                "focus": true,
+                "panel": "dedicated"
+            },
+            "problemMatcher": []
+        },
+        {
+            "label": "Jalankan Soal 2 - Biaya parkir",
+            "type": "process",
+            "command": "java",
+            "args": [
+                "soal2/soal2.java"
+            ],
+            "options": {
+                "cwd": "${workspaceFolder}"
+            },
+            "presentation": {
+                "reveal": "always",
+                "focus": true,
+                "panel": "dedicated"
+            },
+            "problemMatcher": []
+        },
+        {
+            "label": "Jalankan Soal 3 - Pengiriman barang",
+            "type": "process",
+            "command": "java",
+            "args": [
+                "soal3/soal3.java"
+            ],
+            "options": {
+                "cwd": "${workspaceFolder}"
+            },
+            "presentation": {
+                "reveal": "always",
+                "focus": true,
+                "panel": "dedicated"
+            },
+            "problemMatcher": []
+        }
+    ]
+}
